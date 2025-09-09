@@ -1,0 +1,16 @@
+name: Jail_Event
+version: '1.0-SNAPSHOT'
+main: org.Jail_Event.jail_Event.Main
+api-version: '1.21'
+
+commands:
+  감옥권:
+    description: 감옥권 아이템을 지급합니다 (OP 전용)
+    usage: /감옥권
+    permission: 감옥권.use
+
+
+permissions:
+  감옥권.use:
+    description: 감옥권을 지급할 수 있는 권한
+    default: op

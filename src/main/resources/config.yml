@@ -1,0 +1,42 @@
+jail:
+  world: "world"
+  x: -16
+  y: 93
+  z: -15
+  yaw: 0        # 선택값
+  pitch: 0      # 선택값
+  duration_seconds: 120    # 수감 시간
+  radius: 5.0              # 이 반경 밖으로 나가면 즉시 감옥으로 복귀
+
+  # 감옥 중 차단할 텔레포트 유발 커맨드(루트명). 필요에 따라 추가/삭제
+  blocked_commands:
+    - tpa
+    - tpahere
+    - tpaccept
+    - tpdeny
+    - etpa
+    - etpahere
+    - etpaccept
+    - etpdeny
+    - home
+    - sethome
+    - delhome
+    - spawn
+    - back
+    - warp
+    - rtp
+    - wild
+    - hub
+    - lobby
+    - tp
+    - teleport
+    - mvtp
+    - suicide
+    - kill
+    - unstuck
+    - escape
+
+  # 아이템/포탈 사용 차단
+  block_ender_pearl: true
+  block_chorus_fruit: true
+  block_portals: true
